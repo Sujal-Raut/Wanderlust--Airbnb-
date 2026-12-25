@@ -90,7 +90,7 @@ Never commit your `.env` file or expose private API credentials.
 ### 5. Start the application
 
 ```bash
-npm start
+node app.js
 ```
 
 If your project uses a different start script, use the command configured in `package.json`.
